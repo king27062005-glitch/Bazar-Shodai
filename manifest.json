@@ -1,6 +1,6 @@
 {
-  "name": "সাপ্তাহিক বাজার",
-  "short_name": "বাজার",
+  "name": "Bazar Shodai",
+  "short_name": "Bazar Shodai",
   "description": "সাপ্তাহিক বাজারের তালিকা ও বাজেট ব্যবস্থাপনা",
   "start_url": "./index.html",
   "scope": "./",
